@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ALIEN Coaching – Home</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef2ff;
+      color: #1a1a2e;
+    }
+
+    header {
+      background: #1a1a2e;
+      color: #fff;
+      padding: 18px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    header .logo {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      color: #a78bfa;
+    }
+
+    header nav a {
+      color: #c4b5fd;
+      text-decoration: none;
+      font-size: 15px;
+      margin-left: 14px;
+      padding: 6px 14px;
+      border: 1px solid #6d28d9;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+
+    header nav a:hover {
+      background: #6d28d9;
+      color: #fff;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 26px;
+      font-weight: 700;
+      margin: 40px 0 10px;
+      color: #1a1a2e;
+    }
+
+    .section-title span { color: #7c3aed; }
+
+    .subtitle {
+      text-align: center;
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+
+    /* --- Classroom Photos --- */
+    .classrooms {
+      display: flex;
+      gap: 20px;
+      max-width: 900px;
+      margin: 0 auto 50px;
+      padding: 0 20px;
+    }
+
+    .classroom-card {
+      flex: 1;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 3px 16px rgba(0,0,0,0.12);
+      background: #fff;
+    }
+
+    .classroom-img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* SVG placeholder classrooms */
+    .classroom-svg {
+      width: 100%;
+      height: 220px;
+      background: linear-gradient(135deg, #1a1a2e 60%, #7c3aed);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .classroom-label {
+      padding: 14px 16px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #1a1a2e;
+    }
+
+    .classroom-label span {
+      display: block;
+      font-size: 12px;
+      color: #888;
+      font-weight: 400;
+      margin-top: 3px;
+    }
+
+    /* --- Subjects --- */
+    .subjects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 18px;
+      max-width: 900px;
+      margin: 0 auto 50px;
+      padding: 0 20px;
+    }
+
+    .subject-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 24px 20px;
+      text-align: center;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      border-top: 4px solid #7c3aed;
+    }
+
+    .subject-icon {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .subject-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #1a1a2e;
+    }
+
+    .subject-card p {
+      font-size: 13px;
+      color: #666;
+      line-height: 1.5;
+    }
+
+    /* --- Teachers --- */
+    .teachers-grid {
+      display: flex;
+      gap: 20px;
+      max-width: 900px;
+      margin: 0 auto 50px;
+      padding: 0 20px;
+      flex-wrap: wrap;
+    }
+
+    .teacher-card {
+      flex: 1;
+      min-width: 200px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 22px 18px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      border-bottom: 4px solid #7c3aed;
+    }
+
+    .teacher-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: #7c3aed;
+      color: #fff;
+      font-size: 20px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+
+    .teacher-card h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1a1a2e;
+    }
+
+    .teacher-subject {
+      font-size: 12px;
+      color: #7c3aed;
+      font-weight: 600;
+      margin: 3px 0 8px;
+    }
+
+    .teacher-card p {
+      font-size: 13px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    .back-btn {
+      display: block;
+      width: fit-content;
+      margin: 0 auto 50px;
+      text-decoration: none;
+      background: #7c3aed;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .back-btn:hover { background: #5b21b6; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+      background: #1a1a2e;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">&#9732; ALIEN</div>
+  <nav>
+    <a href="index.html">Registration</a>
+    <a href="toppers.html">Top Students</a>
+  </nav>
+</header>
+
+<!-- Classrooms -->
+<div class="section-title">Our <span>Classrooms</span></div>
+<p class="subtitle">Modern, well-equipped learning spaces designed for focus and growth.</p>
+
+<div class="classrooms">
+
+  <div class="classroom-card">
+    <svg class="classroom-svg" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+      <!-- room bg -->
+      <rect width="400" height="220" fill="#1a1a2e"/>
+      <!-- whiteboard -->
+      <rect x="40" y="20" width="320" height="80" rx="4" fill="#f0f0f0"/>
+      <text x="200" y="68" font-size="18" font-weight="bold" fill="#7c3aed" text-anchor="middle" font-family="Arial">ALIEN COACHING</text>
+      <rect x="40" y="115" width="80" height="55" rx="3" fill="#2a2a4e"/>
+      <rect x="135" y="115" width="80" height="55" rx="3" fill="#2a2a4e"/>
+      <rect x="230" y="115" width="80" height="55" rx="3" fill="#2a2a4e"/>
+      <rect x="55" y="125" width="50" height="30" rx="2" fill="#3a3a6e"/>
+      <rect x="150" y="125" width="50" height="30" rx="2" fill="#3a3a6e"/>
+      <rect x="245" y="125" width="50" height="30" rx="2" fill="#3a3a6e"/>
+      <rect x="155" y="180" width="90" height="8" rx="2" fill="#7c3aed"/>
+      <text x="200" y="214" font-size="11" fill="#a78bfa" text-anchor="middle" font-family="Arial">Classroom A – Main Hall</text>
+    </svg>
+    <div class="classroom-label">
+      Main Classroom – Hall A
+      <span>Capacity: 40 students | Smart board enabled</span>
+    </div>
+  </div>
+
+  <div class="classroom-card">
+    <svg class="classroom-svg" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+      <rect width="400" height="220" fill="#0f172a"/>
+      <rect x="30" y="18" width="340" height="70" rx="4" fill="#1e3a5f"/>
+      <text x="200" y="47" font-size="13" fill="#93c5fd" text-anchor="middle" font-family="Arial">SCIENCE LAB – ALIEN</text>
+      <circle cx="80" cy="150" r="30" fill="#1e3a5f"/>
+      <circle cx="160" cy="150" r="30" fill="#1e3a5f"/>
+      <circle cx="240" cy="150" r="30" fill="#1e3a5f"/>
+      <circle cx="320" cy="150" r="30" fill="#1e3a5f"/>
+      <circle cx="80" cy="150" r="15" fill="#7c3aed" opacity="0.7"/>
+      <circle cx="160" cy="150" r="15" fill="#7c3aed" opacity="0.7"/>
+      <circle cx="240" cy="150" r="15" fill="#7c3aed" opacity="0.7"/>
+      <circle cx="320" cy="150" r="15" fill="#7c3aed" opacity="0.7"/>
+      <text x="200" y="214" font-size="11" fill="#93c5fd" text-anchor="middle" font-family="Arial">Lab Classroom B – Science Wing</text>
+    </svg>
+    <div class="classroom-label">
+      Science Lab – Wing B
+      <span>Capacity: 24 students | Fully equipped lab</span>
+    </div>
+  </div>
+
+</div>
+
+<!-- Subjects -->
+<div class="section-title">Subjects We <span>Offer</span></div>
+<p class="subtitle">Expert coaching across all key academic disciplines.</p>
+
+<div class="subjects-grid">
+  <div class="subject-card">
+    <div class="subject-icon">&#9883;</div>
+    <h3>Mathematics</h3>
+    <p>From basics to advanced calculus — we make maths easy and enjoyable for every student.</p>
+  </div>
+  <div class="subject-card">
+    <div class="subject-icon">&#9875;</div>
+    <h3>Science</h3>
+    <p>Physics, Chemistry &amp; Biology taught with real experiments and conceptual clarity.</p>
+  </div>
+  <div class="subject-card">
+    <div class="subject-icon">&#127758;</div>
+    <h3>English</h3>
+    <p>Grammar, comprehension, writing skills and literature covered in a structured way.</p>
+  </div>
+  <div class="subject-card">
+    <div class="subject-icon">&#128218;</div>
+    <h3>Social Science</h3>
+    <p>History, Geography, Civics and Economics explained with maps, timelines and discussions.</p>
+  </div>
+</div>
+
+<!-- Teachers -->
+<div class="section-title">Meet Our <span>Teachers</span></div>
+<p class="subtitle">Experienced educators who are passionate about student success.</p>
+
+<div class="teachers-grid">
+  <div class="teacher-card">
+    <div class="teacher-avatar">RS</div>
+    <h3>Mr. Ramesh Shah</h3>
+    <div class="teacher-subject">Mathematics</div>
+    <p>15+ years of teaching experience. Known for making complex problems simple with step-by-step solutions.</p>
+  </div>
+  <div class="teacher-card">
+    <div class="teacher-avatar">PD</div>
+    <h3>Ms. Priya Desai</h3>
+    <div class="teacher-subject">Science</div>
+    <p>M.Sc. in Physics. Brings concepts to life through hands-on lab sessions and real-world examples.</p>
+  </div>
+  <div class="teacher-card">
+    <div class="teacher-avatar">AK</div>
+    <h3>Ms. Anita Kulkarni</h3>
+    <div class="teacher-subject">English</div>
+    <p>Former school principal with a passion for literature and communication skills development.</p>
+  </div>
+</div>
+
+<a href="index.html" class="back-btn">&#8592; Back to Registration</a>
+
+<footer>
+  &copy; 2026 ALIEN Coaching Classes &nbsp;|&nbsp; All rights reserved
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ALIEN Coaching – Top Students</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef2ff;
+      color: #1a1a2e;
+    }
+
+    header {
+      background: #1a1a2e;
+      color: #fff;
+      padding: 18px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    header .logo {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      color: #a78bfa;
+    }
+
+    header nav a {
+      color: #c4b5fd;
+      text-decoration: none;
+      font-size: 15px;
+      margin-left: 14px;
+      padding: 6px 14px;
+      border: 1px solid #6d28d9;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+
+    header nav a:hover {
+      background: #6d28d9;
+      color: #fff;
+    }
+
+    .hero-banner {
+      background: #1a1a2e;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero-banner h1 {
+      font-size: 32px;
+      color: #a78bfa;
+      letter-spacing: 2px;
+    }
+
+    .hero-banner p {
+      color: #c4b5fd;
+      margin-top: 8px;
+      font-size: 15px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 700;
+      margin: 40px 0 8px;
+      color: #1a1a2e;
+    }
+
+    .section-title span { color: #7c3aed; }
+
+    .subtitle {
+      text-align: center;
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 32px;
+    }
+
+    .toppers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 22px;
+      max-width: 900px;
+      margin: 0 auto 50px;
+      padding: 0 20px;
+    }
+
+    .topper-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 28px 20px;
+      text-align: center;
+      box-shadow: 0 3px 16px rgba(0,0,0,0.10);
+      position: relative;
+      border-top: 5px solid #7c3aed;
+      transition: transform 0.2s;
+    }
+
+    .topper-card:hover { transform: translateY(-4px); }
+
+    .rank-badge {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #7c3aed;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 14px;
+      border-radius: 20px;
+      letter-spacing: 1px;
+    }
+
+    .rank-1 .rank-badge { background: #d97706; }
+    .rank-2 .rank-badge { background: #6b7280; }
+    .rank-3 .rank-badge { background: #92400e; }
+    .rank-4 .rank-badge { background: #7c3aed; }
+
+    .topper-avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #7c3aed;
+      color: #fff;
+      font-size: 24px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 14px auto 14px;
+    }
+
+    .rank-1 .topper-avatar { background: #d97706; }
+    .rank-2 .topper-avatar { background: #6b7280; }
+    .rank-3 .topper-avatar { background: #92400e; }
+
+    .topper-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 4px;
+    }
+
+    .topper-class {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 12px;
+    }
+
+    .marks-bar-wrapper {
+      background: #eef2ff;
+      border-radius: 10px;
+      height: 10px;
+      width: 100%;
+      overflow: hidden;
+      margin-bottom: 6px;
+    }
+
+    .marks-bar {
+      height: 100%;
+      border-radius: 10px;
+      background: #7c3aed;
+    }
+
+    .rank-1 .marks-bar { background: #d97706; }
+    .rank-2 .marks-bar { background: #6b7280; }
+    .rank-3 .marks-bar { background: #92400e; }
+
+    .marks-label {
+      font-size: 20px;
+      font-weight: 700;
+      color: #7c3aed;
+      margin-top: 6px;
+    }
+
+    .rank-1 .marks-label { color: #d97706; }
+    .rank-2 .marks-label { color: #6b7280; }
+    .rank-3 .marks-label { color: #92400e; }
+
+    .marks-sub {
+      font-size: 12px;
+      color: #888;
+    }
+
+    .back-btn {
+      display: block;
+      width: fit-content;
+      margin: 0 auto 50px;
+      text-decoration: none;
+      background: #7c3aed;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .back-btn:hover { background: #5b21b6; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+      background: #1a1a2e;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">&#9732; ALIEN</div>
+  <nav>
+    <a href="index.html">Registration</a>
+    <a href="home.html">Home</a>
+  </nav>
+</header>
+
+<div class="hero-banner">
+  <h1>&#127942; Hall of Fame</h1>
+  <p>Celebrating our brightest stars – top performers of the year!</p>
+</div>
+
+<div class="section-title">Our <span>Top Students</span></div>
+<p class="subtitle">All scorers above 90% – the pride of ALIEN Coaching.</p>
+
+<div class="toppers-grid">
+
+  <div class="topper-card rank-1">
+    <div class="rank-badge">&#127941; RANK 1</div>
+    <div class="topper-avatar">AV</div>
+    <h3>Aarav Verma</h3>
+    <div class="topper-class">Class 10 &nbsp;|&nbsp; Delhi Public School</div>
+    <div class="marks-bar-wrapper">
+      <div class="marks-bar" style="width: 98%;"></div>
+    </div>
+    <div class="marks-label">98%</div>
+    <div class="marks-sub">490 / 500 marks</div>
+  </div>
+
+  <div class="topper-card rank-2">
+    <div class="rank-badge">&#129352; RANK 2</div>
+    <div class="topper-avatar">PS</div>
+    <h3>Priya Shah</h3>
+    <div class="topper-class">Class 12 &nbsp;|&nbsp; St. Xavier's School</div>
+    <div class="marks-bar-wrapper">
+      <div class="marks-bar" style="width: 95%;"></div>
+    </div>
+    <div class="marks-label">95%</div>
+    <div class="marks-sub">475 / 500 marks</div>
+  </div>
+
+  <div class="topper-card rank-3">
+    <div class="rank-badge">&#129353; RANK 3</div>
+    <div class="topper-avatar">RM</div>
+    <h3>Rohan Mehta</h3>
+    <div class="topper-class">Class 10 &nbsp;|&nbsp; Kendriya Vidyalaya</div>
+    <div class="marks-bar-wrapper">
+      <div class="marks-bar" style="width: 93%;"></div>
+    </div>
+    <div class="marks-label">93%</div>
+    <div class="marks-sub">465 / 500 marks</div>
+  </div>
+
+  <div class="topper-card rank-4">
+    <div class="rank-badge">&#11088; RANK 4</div>
+    <div class="topper-avatar">NP</div>
+    <h3>Nisha Patel</h3>
+    <div class="topper-class">Class 9 &nbsp;|&nbsp; Ryan International</div>
+    <div class="marks-bar-wrapper">
+      <div class="marks-bar" style="width: 91%;"></div>
+    </div>
+    <div class="marks-label">91%</div>
+    <div class="marks-sub">455 / 500 marks</div>
+  </div>
+
+</div>
+
+<a href="index.html" class="back-btn">&#8592; Back to Registration</a>
+
+<footer>
+  &copy; 2026 ALIEN Coaching Classes &nbsp;|&nbsp; All rights reserved
+</footer>
+
+</body>
+</html>
